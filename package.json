@@ -1,0 +1,14 @@
+{
+  "name": "github-repo-reports-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "cdk",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  }
+}
